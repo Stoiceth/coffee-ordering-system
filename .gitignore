@@ -1,0 +1,26 @@
+# Visual Studio / user-specific files
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+# Build results
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.exe
+*.exe.config
+*.pdb
+*.cache
+*.resources
+
+# ReSharper / Rider
+.idea/
+*.DotSettings.user
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
